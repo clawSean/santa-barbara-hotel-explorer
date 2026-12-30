@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Santa Barbara Hotel Explorer</title>
+<style>
+@page{size:6.2in 10.7in;margin:.34in}*{box-sizing:border-box}body{max-width:660px;margin:0 auto;padding:14px;background:#faf7f0;color:#153633;font:15px/1.43 system-ui,sans-serif}header{padding:24px 23px;background:#103f3b;color:#fff8e8;border-radius:16px}h1{font:43px/.96 Georgia;margin:9px 0 12px}h2{font:27px/1.1 Georgia;margin:16px 0 8px}p{margin:7px 0}small,.k{font-size:11px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}.muted{color:#45605b;font-size:12px}.box{background:#e6ede3;padding:12px 14px;border-radius:10px;margin:12px 0}.urgent{background:#f8e6ca}table{border-collapse:collapse;width:100%;font-size:12px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:7px 3px;border-bottom:1px solid #d3ded6}th:first-child,td:first-child{text-align:left}th:nth-child(4),td:nth-child(4){background:#e3ebe0}a{color:#0d635b}article{border-bottom:1px solid #cfdbd2;padding:8px 0;break-inside:avoid}article p{margin:3px 0}.page{break-after:page}.page:last-of-type{break-after:auto}ul,ol{padding-left:20px;margin:8px 0}li{margin:5px 0}@media print{body{padding:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}}@media(max-width:370px){body{padding:8px}th,td{padding:5px 2px;font-size:11px}}
+</style>
+<section class="page">
+<header><span class="k">California coast · March 2027</span><h1>Santa Barbara<br>Hotel Explorer</h1><p>Four two-night windows, a coastal getaway, and two very different Chase credits.</p></header>
+<div class="box"><b>My pick: Santa Barbara Inn, March 26–28.</b> East Beach is the reason to pick it over downtown. If saving cash matters more, check Crowne Plaza Ventura Beach first.</div>
+<h2>Explore your options</h2>
+<div class="controls box"><label>Stay dates<select id="dates"><option value="1">Mar 19–21 · Weekend before</option><option value="2">Mar 24–26 · Midweek</option><option value="3" selected>Mar 26–28 · Friday arrival</option><option value="4">Apr 2–4 · Weekend after</option></select></label>
+<label>Chase scenario<select id="credit"><option value="none">No credit</option><option value="edit">The Edit · up to $250</option><option value="select">Select Hotels · up to $250</option><option value="both">Both available · up to $500</option></select></label>
+<label><input type="checkbox" id="sort"> Sort by estimated cost</label></div>
+<p id="output" aria-live="polite"></p><div id="cards"></div>
+<details><summary>See all public rates</summary>
+<h2>Pick your dates</h2>
+<p class="muted">2027 · Two adults, two nights · Public Google Hotels snapshots checked Dec. 30, 2026. Not Chase quotes. Verify taxes, mandatory fees, parking, room type and cancellation. “—” means no usable quote returned, not sold out.</p>
+<table><thead><tr><th>Hotel</th><th>Mar 19–21</th><th>Mar 24–26</th><th>Mar 26–28</th><th>Apr 2–4</th></tr></thead><tbody>
+<tr><td>Santa Barbara Inn</td><td>$829</td><td>$765</td><td>$805</td><td>$1,273</td></tr>
+<tr><td>Crowne Plaza Ventura</td><td>$554</td><td>—</td><td>$471</td><td>$557</td></tr>
+<tr><td>Holiday Inn Exp. Carpinteria</td><td>$517</td><td>$427</td><td>$573</td><td>$546</td></tr>
+<tr><td>Kimpton Canary</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Hotel Californian</td><td>$1,139</td><td>$968</td><td>$1,228</td><td>—</td></tr>
+<tr><td>Harbor View Inn</td><td>$697</td><td>$623</td><td>$684</td><td>$792</td></tr>
+<tr><td>Mar Monte</td><td>$722</td><td>$561</td><td>$678</td><td>$920</td></tr>
+<tr><td>The Milo</td><td>$692</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Hilton Beachfront</td><td>—</td><td>$750</td><td>—</td><td>$1,325</td></tr>
+</tbody></table></details>
+<p><b>Mar 26–28:</b> Fri–Sun, Friday arrival. <b>Mar 24–26:</b> Wed–Fri, weekday stay; best weekday test. <b>Mar 19–21:</b> weekend before. <b>Apr 2–4:</b> weekend after; pricey at the Inn. </p>
+</section>
+<section class="page">
+<span class="k">01 / Choose the vibe</span><h2>The shortlist</h2>
+<article><b><a href="https://www.santabarbarainn.com/faq">Santa Barbara Inn</a> · East Beach pick</b><p>East Beach, ocean walks, outdoor pool and whirlpool. No resort fee; street parking is free where available or valet is $29/day. Direct booking lists a $25 breakfast credit for two. No verified hotel-credit eligibility.</p></article>
+<article><b><a href="https://www.ihg.com/crowneplaza/hotels/us/en/ventura/vntca/hoteldetail">Crowne Plaza Ventura Beach</a> · Best seaside value</b><p>Oceanfront by Ventura Pier, not in Santa Barbara. IHG makes it a Select Hotels candidate. Check parking and room view before comparing.</p></article>
+<article><b><a href="https://www.ihg.com/holidayinnexpress/hotels/us/en/carpinteria/cpyca/hoteldetail">Holiday Inn Express Carpinteria</a> · Practical fallback</b><p>IHG Select Hotels candidate with breakfast and parking included per hotel; near the beach, not on it. The weekday $427 public quote is the best of the main credit candidates with returned prices.</p></article>
+<article><b><a href="https://www.ihg.com/kimptonhotels/hotels/us/en/canary-hotel-santa-barbara-ca/sabcn/hoteldetail">Kimpton Canary</a> · First hotel to check for both credits</b><p>Downtown dining, rooftop pool and $55/day hotel valet. IHG plus reported Edit participation. Check the badge and Pay Now price for your exact dates; no fresh usable Canary quote.</p></article>
+<article><b><a href="https://www.hotelcalifornian.com/">Hotel Californian</a> · Luxury near the waterfront</b><p>Funk Zone location for wine and restaurants. Reported Edit candidate, not a Select-brand match. Even the $968 weekday public benchmark is steep for a single $250 credit.</p></article>
+<article><b>Comparison picks and splurges</b><p>Harbor View Inn, Mar Monte, The Milo and Hilton Beachfront are useful coastal cash comparisons; neither requested credit verified. For an eligible Hilton-direct rate, check Gold perks and any available Hilton card credit separately. Bacara (Goleta), El Encanto (hillside), and San Ysidro Ranch (Montecito) were earlier luxury leads; do not assume a live Edit badge or price.</p></article>
+<p class="muted">Pool lovers: the Inn’s whirlpool and Canary’s rooftop are the draw here. No waterslide or lazy river verified for the shortlist.</p>
+</section>
+<section class="page">
+<span class="k">02 / Decide what to book</span><h2>Make the credit beat cash</h2>
+<div class="box urgent"><b>Dec. 31, 2026 is the key deadline.</b> Chase still shows the separate Select Hotels $250 ending then. An eligible March stay can be prepaid this year; don’t assume a January purchase qualifies or count on a last-minute charge. Check the live account meter first.</div>
+<p><b>The Edit:</b> Up to $250 per eligible prepaid Chase Travel Edit booking (2+ nights), up to $500 per calendar year. A January purchase uses 2027 eligibility under current rules. Verify breakfast for two and the property credit in the rate details; neither is cash back.</p>
+<p><b>Select Hotels:</b> Up to $250 on qualifying prepaid 2+ night Chase Travel stays at eligible brands including IHG. No Edit badge required for this credit alone. Neither credit applies to Pay Later or an all-points purchase.</p>
+<p><b>Both:</b> Chase explicitly allows stacking on the same qualifying booking. Canary is the local lead, not a confirmed stack. Up to $500 only if both balances and enough eligible cash spend remain.</p>
+<h2>Two prices to look for</h2>
+<div class="box"><b>Ventura March 26–28:</b> A qualifying Chase total of <b>$721 or less</b> matches or beats the $471 public benchmark after $250 back, assuming comparable rooms, fees and terms. A $550 Chase total would net $300 before separately charged fees.</div>
+<div class="box"><b>Canary with both credits:</b> Cap the Pay Now quote at <b>$890</b> to target $500 including two nights of $55 valet, assuming the full stack and no other charges. With Edit alone the equivalent cap is $640.</div>
+<ol><li>Open <a href="https://www.chase.com/travel">Chase Travel</a> and check remaining balances first.</li><li>Search March 26–28, then March 24–26. Check Ventura first for the expiring credit and Canary if you’d trade beach access for downtown.</li><li>Compare refundable Pay Now totals against the same room direct. Include at-property fees and parking; don’t subtract breakfast or property credit as cash.</li></ol>
+<p class="muted">Sources: <a href="https://www.chase.com/travel/guide/hotels/the-edit-chase-travel-credits-benefits">Chase’s stacking guide</a> · <a href="https://www.chase.com/sapphire-cards/personal/reserve">Reserve benefit terms</a> · <a href="https://perkmon.com/tools/hotel-map/chase-edit/santa-barbara">Third-party Edit leads</a> · <a href="https://www.google.com/travel/hotels/Santa%20Barbara">Google Hotels</a>. No live portal quote, credit balance or reservation verified.</p>
+</section><style>.controls{display:grid;gap:10px}.controls label{font-weight:650}select{display:block;width:100%;font:inherit;padding:9px;margin-top:3px;color:#153633;background:white;border:1px solid #77958c;border-radius:7px}#cards article{padding:13px;background:white;border-radius:10px;margin:8px 0}summary{cursor:pointer;margin:15px 0;font-weight:700}.amount{float:right;font-weight:800}#output{font-size:13px}</style>
+<script>
+const routes=['none','select','select','both','edit','none','none','none','none'];
+const rows=[...document.querySelectorAll('tbody tr')].map((tr,i)=>({i,name:tr.cells[0].textContent, rates:[...tr.cells].map(c=>Number(c.textContent.replace(/[^0-9]/g,''))||null),route:routes[i]}));
+const dates=document.querySelector('#dates'), credit=document.querySelector('#credit'), sort=document.querySelector('#sort'), cards=document.querySelector('#cards');
+const fmt=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
+function render(){
+ const mode=credit.value;
+ document.querySelector('#output').textContent=mode==='none'?'Public two-night prices, not live Chase quotes.':'What-if only: public prices minus possible credits. Actual Chase Pay Now prices, balances and eligibility are unverified; Select Hotels has a Dec. 31, 2026 cutoff.';
+ const view=rows.map(h=>{const gross=h.rates[dates.value], e=['both','edit'].includes(h.route)&&['both','edit'].includes(mode), s=['both','select'].includes(h.route)&&['both','select'].includes(mode), cap=250*(Number(e)+Number(s));return {...h,gross,cap,net:gross===null?null:Math.max(0,gross-cap)}});
+ if(sort.checked)view.sort((a,b)=>(a.net??Infinity)-(b.net??Infinity));
+ cards.replaceChildren(...view.map(h=>{
+  const a=document.createElement('article'), b=document.createElement('b'), price=document.createElement('span'), p=document.createElement('p');
+  b.textContent=h.name;price.className='amount';price.textContent=h.net===null?'No quote':fmt(h.net);
+  p.className='muted';p.textContent=h.cap?(h.gross?fmt(h.gross)+' public benchmark · ':'')+'Up to '+fmt(h.cap)+' conditional credit'+(h.gross?' · before extra fees':' · check Chase Pay Now') : h.gross?'Public benchmark · no credit applied':'No usable public rate for these dates';
+  a.append(price,b,p);return a;
+ }));
+}
+[dates,credit,sort].forEach(el=>el.addEventListener('change',render));render();
+</script></html>
